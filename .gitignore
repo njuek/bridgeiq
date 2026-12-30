@@ -1,0 +1,24 @@
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data: download separately (see data/.gitkeep); never commit raw NBI files
+data/*
+!data/.gitkeep
+
+# Generated outputs (curated screenshots live in docs/images/)
+outputs/
+
+# IDE
+.vscode/
+.idea/
